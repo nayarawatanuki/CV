@@ -12,12 +12,12 @@
 </head>
 <body>
     <header class="header">
-        <nav class="menu">
+        <nav class="menu" aria-label="Navegação principal">
             <ul class="menu-list">
                 <li class="menu-inline">
                     <a class="menu-link"  href="../index.html" aria-label="Home">Home</a></li>
                 <li class="menu-inline">
-                    <a class="menu-link active" href="./index.html" aria-label="Currículo">CV</a>
+                    <a class="menu-link active" href="./index.html" aria-current="page">CV</a>
                 </li>
                 <li class="menu-inline">
                     <a class="menu-link" href="../Contact/index.html" aria-label="Contatos">Contatos</a>
@@ -28,7 +28,7 @@
     <main>
         <article class="card A4">
             <header>
-                <h1 class="cv-title" id="cv-name"></h1>
+                <h1 class="cv-title" id="cv-name">Nayara Watanuki</h1>
                 <p>
                     <i class="fas fa-birthday-cake icons icons-cv"></i>
                     <strong>Data de nascimento:</strong> 23/05/1997
@@ -55,7 +55,7 @@
                     </a>
                 </address>
             </header>
-            
+
             <section class="cv-objective" aria-labelledby="objective-title">
                 <h2 id="objective-title">Objetivo Profissional</h2>
                 <p id="cv-objective"></p>
@@ -83,9 +83,9 @@
 
             <section class="cv-extracurricular-courses" aria-labelledby="courses-title">
                 <h2 id="courses-title">Cursos Complementares</h2>
-                <ul id="cv-skills"></ul>
+                <div id="cv-skills"></div>
             </section>
-        </artcile>
+        </article>
     </main>
     <script src="../js/data.js"></script>
 </body>

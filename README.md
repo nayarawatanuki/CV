@@ -65,7 +65,7 @@ Se preferir, [baixe o projeto em zip](https://github.com/nayarawatanuki/CV/archi
 
 - **HTML, CSS e JavaScript**, sem framework nem etapa de build
 - **Font Awesome** para os ícones
-- **GitHub Actions** para validar as branches e publicar no **GitHub Pages**
+- **GitHub Actions** para validar o HTML das pull requests e publicar no **GitHub Pages**
 
 </br>
 
